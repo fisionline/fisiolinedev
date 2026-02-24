@@ -1,0 +1,217 @@
+/* Global CSS Variables for Dynamic Theming */
+:root {
+  --primary-color: #7B61FF;
+  --primary-hover: #6A51E6;
+  --primary-light: #E8E4FF;
+  --secondary-color: #153f79;
+  --secondary-hover: #0f2d5a;
+}
+
+/* ===== PRIMARY COLOR OVERRIDES ===== */
+
+/* Background - Primary */
+.bg-\[\#7B61FF\] {
+  background-color: var(--primary-color) !important;
+}
+
+/* Hover Background - Primary */
+.hover\:bg-\[\#6A51E6\]:hover,
+.hover\:bg-\[\#7B61FF\]:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+/* Text - Primary */
+.text-\[\#7B61FF\] {
+  color: var(--primary-color) !important;
+}
+
+.hover\:text-\[\#7B61FF\]:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Border - Primary */
+.border-\[\#7B61FF\] {
+  border-color: var(--primary-color) !important;
+}
+
+.border-l-\[\#7B61FF\] {
+  border-left-color: var(--primary-color) !important;
+}
+
+.hover\:border-\[\#7B61FF\]:hover {
+  border-color: var(--primary-color) !important;
+}
+
+/* Focus Ring - Primary */
+.focus\:ring-\[\#7B61FF\]:focus {
+  --tw-ring-color: var(--primary-color) !important;
+}
+
+/* Focus Outline */
+.focus\:outline-\[\#7B61FF\]:focus {
+  outline-color: var(--primary-color) !important;
+}
+
+/* Gradients - Primary */
+.from-\[\#7B61FF\] {
+  --tw-gradient-from: var(--primary-color) !important;
+}
+
+.to-\[\#7B61FF\] {
+  --tw-gradient-to: var(--primary-color) !important;
+}
+
+/* ===== SECONDARY COLOR OVERRIDES ===== */
+
+/* Background - Secondary */
+.bg-\[\#153f79\] {
+  background-color: var(--secondary-color) !important;
+}
+
+/* Hover Background - Secondary */
+.hover\:bg-\[\#0f2d5a\]:hover,
+.hover\:bg-\[\#153f79\]:hover {
+  background-color: var(--secondary-hover) !important;
+}
+
+/* Text - Secondary */
+.text-\[\#153f79\] {
+  color: var(--secondary-color) !important;
+}
+
+/* Border - Secondary */
+.border-\[\#153f79\] {
+  border-color: var(--secondary-color) !important;
+}
+
+/* ===== INDIGO MAPPINGS (Tailwind defaults) ===== */
+
+/* Indigo 500 -> Primary */
+.bg-indigo-500 {
+  background-color: var(--primary-color) !important;
+}
+
+.hover\:bg-indigo-500:hover {
+  background-color: var(--primary-color) !important;
+}
+
+/* Indigo 600 -> Primary Hover */
+.bg-indigo-600 {
+  background-color: var(--primary-hover) !important;
+}
+
+.hover\:bg-indigo-600:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+/* Indigo 700 -> Secondary */
+.bg-indigo-700,
+.bg-indigo-800 {
+  background-color: var(--secondary-color) !important;
+}
+
+.hover\:bg-indigo-700:hover,
+.hover\:bg-indigo-800:hover {
+  background-color: var(--secondary-hover) !important;
+}
+
+/* Indigo Text */
+.text-indigo-500 {
+  color: var(--primary-color) !important;
+}
+
+.text-indigo-600 {
+  color: var(--primary-hover) !important;
+}
+
+.hover\:text-indigo-500:hover,
+.hover\:text-indigo-600:hover {
+  color: var(--primary-hover) !important;
+}
+
+/* Indigo Border */
+.border-indigo-500 {
+  border-color: var(--primary-color) !important;
+}
+
+.border-indigo-100,
+.border-indigo-200 {
+  border-color: var(--primary-light) !important;
+}
+
+/* Indigo Light Backgrounds */
+.bg-indigo-50 {
+  background-color: var(--primary-light) !important;
+}
+
+.bg-indigo-50\/50,
+.bg-indigo-50\/30 {
+  background-color: color-mix(in srgb, var(--primary-light) 50%, white) !important;
+}
+
+.hover\:bg-indigo-50:hover {
+  background-color: var(--primary-light) !important;
+}
+
+/* Indigo Ring */
+.ring-indigo-500,
+.focus\:ring-indigo-500:focus {
+  --tw-ring-color: var(--primary-color) !important;
+}
+
+/* Indigo Gradients */
+.from-indigo-500 {
+  --tw-gradient-from: var(--primary-color) !important;
+}
+
+.from-indigo-600 {
+  --tw-gradient-from: var(--primary-hover) !important;
+}
+
+.to-indigo-500 {
+  --tw-gradient-to: var(--primary-color) !important;
+}
+
+.to-indigo-800,
+.to-indigo-900 {
+  --tw-gradient-to: var(--secondary-color) !important;
+}
+
+/* ===== SHADOW MAPPINGS ===== */
+.shadow-indigo-100,
+.shadow-indigo-200 {
+  --tw-shadow-color: var(--primary-light) !important;
+}
+
+/* ===== UTILITY CLASSES ===== */
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-primary-hover:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.border-primary {
+  border-color: var(--primary-color) !important;
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
+
+.bg-secondary-hover:hover {
+  background-color: var(--secondary-hover) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+
+.border-secondary {
+  border-color: var(--secondary-color) !important;
+}
